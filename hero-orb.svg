@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Anwar Hosny — UI/UX designer working on a design canvas with an AI assistant orb">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1016"/><stop offset="0.55" stop-color="#0E1A16"/><stop offset="1" stop-color="#101826"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5EEAD4"/><stop offset="0.55" stop-color="#4ADE80"/><stop offset="1" stop-color="#60A5FA"/></linearGradient>
+<radialGradient id="orb" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="0.28" stop-color="#B7F4D8" stop-opacity="0.85"/><stop offset="0.62" stop-color="#2E7D5B" stop-opacity="0.9"/><stop offset="1" stop-color="#0E2A3A"/></radialGradient>
+<radialGradient id="core" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#86EFAC"/><stop offset="1" stop-color="#22C55E" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#FFFFFF" opacity="0.07"/></pattern>
+<filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="28"/></filter>
+</defs>
+<rect width="1200" height="440" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="440" rx="28" fill="url(#dots)"/>
+<circle cx="180" cy="60" r="120" fill="#4ADE80" opacity="0.16" filter="url(#soft)"/>
+<circle cx="1080" cy="380" r="140" fill="#60A5FA" opacity="0.16" filter="url(#soft)"/>
+<circle cx="760" cy="40" r="90" fill="#5EEAD4" opacity="0.12" filter="url(#soft)"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="60" y="66" width="196" height="34" rx="17" fill="#FFFFFF" opacity="0.08"/>
+<circle cx="84" cy="83" r="6" fill="#4ADE80"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="100" y="89" font-size="15" font-weight="600" fill="#D7E3F4" letter-spacing="2">OPEN TO WORK</text>
+<text x="58" y="172" font-size="64" font-weight="800" fill="#FFFFFF" letter-spacing="1">ANWAR</text>
+<text x="58" y="238" font-size="64" font-weight="800" fill="url(#acc)" letter-spacing="1">HOSNY</text>
+<text x="60" y="282" font-size="21" font-weight="700" fill="#E6EDF3">UI/UX &amp; Product Designer</text>
+<text x="60" y="312" font-size="17" fill="#9FB3C8">AI Agents · Automation · Products that sell</text>
+<rect x="60" y="340" width="252" height="42" rx="21" fill="url(#acc)"/>
+<text x="186" y="367" font-size="17" font-weight="800" fill="#0B1016" text-anchor="middle">Design. Automate. Sell.</text>
+</g>
+<g>
+<rect x="540" y="54" width="380" height="282" rx="20" fill="#121A24" stroke="#2A3646" stroke-width="2"/>
+<rect x="540" y="54" width="380" height="42" rx="20" fill="#18222F"/>
+<circle cx="566" cy="75" r="7" fill="#FF7A90"/><circle cx="590" cy="75" r="7" fill="#FFD166"/><circle cx="614" cy="75" r="7" fill="#4ADE80"/>
+<text x="730" y="81" font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#C9D6E4" text-anchor="middle">anwar — design canvas</text>
+<rect x="566" y="116" width="118" height="196" rx="18" fill="#0E1620" stroke="#33465C" stroke-width="2"/>
+<rect x="582" y="134" width="86" height="14" rx="7" fill="#E6EDF3"/>
+<rect x="582" y="158" width="60" height="10" rx="5" fill="#5B7189"/>
+<rect x="582" y="182" width="86" height="64" rx="14" fill="url(#acc)" opacity="0.9"/>
+<circle cx="625" cy="214" r="17" fill="#FFFFFF" opacity="0.9"/>
+<rect x="582" y="260" width="86" height="30" rx="15" fill="#FFFFFF"/>
+<text x="625" y="280" font-family="Segoe UI, Helvetica, sans-serif" font-size="13" font-weight="800" fill="#0B1016" text-anchor="middle">Buy now</text>
+<rect x="706" y="116" width="188" height="88" rx="16" fill="#16202D" stroke="#33465C" stroke-width="2"/>
+<rect x="724" y="134" width="110" height="14" rx="7" fill="#E6EDF3"/>
+<rect x="724" y="158" width="150" height="10" rx="5" fill="#5B7189"/>
+<rect x="724" y="176" width="72" height="18" rx="9" fill="url(#acc)"/>
+<rect x="706" y="220" width="88" height="92" rx="16" fill="#16202D" stroke="#33465C" stroke-width="2"/>
+<circle cx="750" cy="254" r="20" fill="none" stroke="url(#acc)" stroke-width="7" stroke-dasharray="92 34" stroke-linecap="round">
+<animateTransform attributeName="transform" type="rotate" from="0 750 254" to="360 750 254" dur="7s" repeatCount="indefinite"/></circle>
+<rect x="724" y="286" width="52" height="10" rx="5" fill="#5B7189"/>
+<rect x="808" y="220" width="86" height="92" rx="16" fill="#16202D" stroke="#33465C" stroke-width="2"/>
+<circle cx="832" cy="248" r="13" fill="#5EEAD4"/><circle cx="858" cy="248" r="13" fill="#4ADE80"/><circle cx="845" cy="274" r="13" fill="#60A5FA"/>
+<rect x="700" y="110" width="200" height="100" rx="18" fill="none" stroke="#5EEAD4" stroke-width="2.5" stroke-dasharray="8 7">
+<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.15;0.45;0.6;1" dur="6s" repeatCount="indefinite"/></rect>
+<rect x="560" y="110" width="130" height="208" rx="20" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-dasharray="8 7" opacity="0">
+<animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="0;0.55;0.65;0.78;0.94;1" dur="6s" repeatCount="indefinite"/></rect>
+<g>
+<animateMotion dur="6s" repeatCount="indefinite" path="M760,190 L830,150 L850,250 L640,270 L625,200 L760,190" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/>
+<path d="M0,0 L0,30 L9,22 L15,36 L21,33 L15,20 L27,20 Z" fill="#FFFFFF" stroke="#0B1016" stroke-width="2" stroke-linejoin="round"/>
+<rect x="24" y="24" width="74" height="26" rx="13" fill="url(#acc)"/>
+<text x="61" y="42" font-family="Segoe UI, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#0B1016" text-anchor="middle">Anwar</text>
+</g>
+</g>
+<g>
+<ellipse cx="1033" cy="332" rx="92" ry="14" fill="#000000" opacity="0.32">
+<animate attributeName="rx" values="92;80;92" dur="5s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="1033" cy="326" rx="104" ry="20" fill="none" stroke="#2A3646" stroke-width="2"/>
+<ellipse cx="1033" cy="326" rx="104" ry="20" fill="none" stroke="url(#acc)" stroke-width="2.5" stroke-dasharray="90 564" stroke-linecap="round">
+<animate attributeName="stroke-dashoffset" values="0;-654" dur="9s" repeatCount="indefinite"/></ellipse>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+<circle cx="1033" cy="212" r="96" fill="#4ADE80" opacity="0.14" filter="url(#soft)"/>
+<ellipse cx="1033" cy="212" rx="126" ry="42" fill="none" stroke="#5EEAD4" stroke-width="1.8" opacity="0.55" transform="rotate(-18 1033 212)" stroke-dasharray="5 9">
+<animate attributeName="stroke-dashoffset" values="0;-140" dur="10s" repeatCount="indefinite"/></ellipse>
+<circle cx="1033" cy="212" r="80" fill="url(#orb)"/>
+<circle cx="1033" cy="212" r="80" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.5"/>
+<path d="M976,168 A72,72 0 0 1 1048,140 A86,86 0 0 0 976,168 Z" fill="#FFFFFF" opacity="0.5"/>
+<circle cx="1033" cy="212" r="34" fill="url(#core)">
+<animate attributeName="r" values="34;38;34" dur="4s" repeatCount="indefinite"/></circle>
+<path d="M1033,178 L1058,212 L1033,246 L1008,212 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="1033" cy="212" r="7" fill="#FFFFFF"/>
+<g>
+<animateMotion dur="9s" repeatCount="indefinite" path="M915,250 A126,42 -18 1,0 1151,174 A126,42 -18 1,0 915,250"/>
+<circle r="8" fill="#0E1A16" stroke="#5EEAD4" stroke-width="2"/><circle r="3" fill="#5EEAD4"/></g>
+<g font-family="Segoe UI, Helvetica, sans-serif">
+<rect x="938" y="86" width="190" height="40" rx="20" fill="#121A24" stroke="#2A3646" stroke-width="1.5"/>
+<circle cx="962" cy="106" r="6" fill="#4ADE80"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="978" y="112" font-size="16" font-weight="700" fill="#E6EDF3">Agent online</text>
+<rect x="1064" y="268" width="104" height="40" rx="14" fill="#121A24" stroke="#2A3646" stroke-width="1.5"/>
+<path d="M1082,288 l7,7 l13,-14" fill="none" stroke="#4ADE80" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1108" y="294" font-size="15" font-weight="700" fill="#E6EDF3">Shipped</text>
+</g>
+</g></g>
+<g font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="800">
+<path d="M650,388 L760,388 M850,388 L960,388" stroke="#33465C" stroke-width="3" stroke-dasharray="6 7"/>
+<g><rect x="540" y="366" width="110" height="44" rx="22" fill="#16202D" stroke="#5EEAD4" stroke-width="2"><animate attributeName="fill" values="#16202D;#14532D;#16202D;#16202D" keyTimes="0;0.12;0.3;1" dur="6s" repeatCount="indefinite"/></rect><text x="595" y="394" fill="#E6EDF3" text-anchor="middle">💬 Prompt</text></g>
+<g><rect x="740" y="366" width="110" height="44" rx="22" fill="#16202D" stroke="#4ADE80" stroke-width="2"><animate attributeName="fill" values="#16202D;#16202D;#14532D;#16202D;#16202D" keyTimes="0;0.25;0.4;0.58;1" dur="6s" repeatCount="indefinite"/></rect><text x="795" y="394" fill="#E6EDF3" text-anchor="middle">◆ Agent</text></g>
+<g><rect x="940" y="366" width="110" height="44" rx="22" fill="#16202D" stroke="#60A5FA" stroke-width="2"><animate attributeName="fill" values="#16202D;#16202D;#1E3A5F;#16202D" keyTimes="0;0.55;0.72;1" dur="6s" repeatCount="indefinite"/></rect><text x="995" y="394" fill="#E6EDF3" text-anchor="middle">🎨 Design</text></g>
+<text x="1112" y="394" fill="#5EEAD4" font-size="22">→ sell</text>
+</g>
+</svg>
