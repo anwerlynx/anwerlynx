@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./hero.svg?v=4" width="100%" alt="Anwar Hosny — UI/UX designer working on a design canvas with his AI robot agent" />
+<img src="./hero-orb.svg" width="100%" alt="Anwar Hosny — UI/UX designer working on a design canvas with his AI robot agent" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=2800&pause=1000&color=4ADE80&center=true&vCenter=true&width=780&lines=I+design+interfaces+people+love;My+AI+agents+do+the+heavy+lifting;Websites%2C+stores+%26+apps+that+sell" alt="Typing animation" />
 
